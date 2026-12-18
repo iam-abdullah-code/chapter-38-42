@@ -77,8 +77,8 @@ function customIndexOf(str, char) {
   return -1;
 }
 
-console.log(customIndexOf("hello world", "w")); // 6
-console.log(customIndexOf("hello world", "z")); // -1
+console.log(customIndexOf("hello world", "w")); 
+console.log(customIndexOf("hello world", "z")); 
 
 // Question 6
 
